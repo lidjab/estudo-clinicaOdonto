@@ -1,0 +1,426 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+h2{
+   color: rgb(9, 108, 201);
+}
+body{
+    overflow-x: hidden;
+}
+button{
+    padding: 10px;
+    width: 260px;
+    border-radius: 60px;
+    border: 2px solid transparent;
+    background-color: blue;
+    cursor: pointer;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: border-color 0.3s ease; 
+}
+button a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+button:hover{
+    
+    border-color: white;
+}
+/*-------------------------------------*/
+/*BANNER */
+.banner{
+    width: 100vw;
+    height: 650px;
+    background: linear-gradient(90deg,rgba(9, 108, 201, 0.923),
+    rgba(40, 128, 251, 0.912), /* Cor do gradiente com transparência */
+    transparent 40%
+  ), url('https://raw.githubusercontent.com/lidjab/estudo-clinicaOdonto/refs/heads/main/Design%20sem%20nome%20(8).png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 60%;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+
+}
+.text-banner{
+    margin-left: 10%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 10px;  
+}
+.text-banner h1{
+    line-height: 0.9;
+    font-size: 50px;
+    width: 600px;
+    color: blue;
+    
+}
+.text-banner span{
+    font-size: 80px;
+   color: white;
+}
+.text-banner p{
+    color:white;
+    margin-bottom: 20px;
+}
+
+
+
+/*----------------------------------------------*/
+/*topo da landing page*/
+.top {
+    /*topo geral*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.logo {
+    background-color: white;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    align-items: center;
+   
+
+}
+
+.logo img {
+    width: 70px;
+    
+}
+nav{
+    margin-top: 75px;
+   
+}
+.nav-list {
+    display: flex;
+    background-color: rgb(9, 108, 201);
+    width: 100vw;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    
+
+}
+
+.nav-list li {
+    list-style: none;
+    padding: 0 20px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 1px 10px;
+}
+
+.nav-list li a:hover {
+    
+    color: rgb(98, 175, 247);
+    
+
+}
+
+
+/*----------------------------------------------*/
+/*SOBRE*/
+
+.sobre{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 650px;
+    width: 100vw;
+    background-color: rgb(255, 255, 255);
+    padding: 40px;
+}
+.box-sobre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    padding: 15px 20px;
+    margin: auto;
+}
+.sobre-img{
+    border-radius: 10px;
+    
+}
+
+.sobre-list{
+    display: flex;
+    margin: auto;
+}
+.sobre-list li{
+    list-style: none;
+    padding: 0 15px;
+    color: white;
+    font-size: 14px;
+    
+}
+.card-sobre{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    flex-direction: column;
+    
+    
+}
+.imagem-card{
+    width: 300px;
+    height: 100px;
+    background-color: rgb(96, 161, 247);
+    box-shadow: 0px 4px 13px 0px rgba(0,0,0,0.34);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0px;
+}
+
+.card-sobre img{
+    width: 40px;
+}
+
+/*---------------------------------------*/
+/*SERVIÇOS*/
+
+.servicos{
+    background-color: rgb(255, 255, 255);
+    height: 460px;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.servico-list-cards{
+    display: flex;
+    list-style: none;
+    margin-top: 20px;
+}
+.servico-list-cards li{
+    padding: 0 20px;
+    width: 250px;
+    color: rgb(9, 108, 201);
+    font-weight: bold;
+    
+}
+.servico-list-cards li img{
+    width: 100px;
+}
+.servico-list-cards li div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.servico-list-cards li div{
+    background-color: rgb(166, 204, 249);
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 13px 0px rgba(0,0,0,0.34);
+    
+}
+.servico-list-cards li:hover{
+    transform: scale(1.1);
+    
+}
+
+/*------------------------------------------------*/
+/*EQUIPE*/
+
+.equipe{
+    background-color: rgb(145, 192, 254);
+    
+    height: 600px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: auto;
+    color: rgb(0, 0, 0);
+}
+
+
+.carrossel{
+    
+    width: 40%;
+    text-align: center;
+}
+
+.perfil-img {
+    
+    width: 400px;
+    /* tamanho da área visível */
+    height: 500px;
+    overflow: hidden;
+    /* corta o que passar */
+    position: relative;
+    margin: 0;
+    padding: 0;
+    border-radius: 10px;
+}
+
+.perfil-img img {
+    display: block;
+    position: absolute;
+    top: -40px;
+    /* move a imagem pra cima */
+    left: 0px;
+    /* move pra esquerda */
+    width: auto;
+    height: 700px;
+    /* controla a proporção */
+}
+.person{
+    width: 400px;
+}
+
+.carrossel{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.imgs-anna img{
+     display: block;
+    position: absolute;
+    top: -40px;
+    /* move a imagem pra cima */
+    left: 0px;
+    /* move pra esquerda */
+    width: auto;
+    height: 300px;
+    /* controla a proporção */
+}
+.imgs-anna{ /*ul*/
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+   
+    
+}
+.imgs-anna li{
+    list-style: none;
+    height: 200px;
+    
+    padding: 0 20px;
+}
+.imgs-anna li div{
+    
+    width: 200px;
+    height: 250px;
+    display: flex;
+    overflow: hidden;
+     position: relative;
+    margin: 0;
+    padding: 0;
+    border-radius: 10px;
+}
+.imgs-anna li:hover{
+    transform: scale(1.1);   
+}
+.imgs-anna .foto1{
+    top: 0px;
+    /* move a imagem pra cima */
+    left: -120px;
+    /* move pra esquerda */
+   
+    height: 250px;
+    /* controla a proporção */
+}
+
+/*------------------------------------------------*/
+/*PARCERIA*/
+.parceria{
+    background-color: rgb(232, 232, 232);
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 auto;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+    
+}
+.parceria-list{
+    display: flex;
+    
+}
+.parceria p{
+    width: 800px;
+    
+}
+.parceria-list li{
+    list-style:none;
+    padding: 0 20px;
+    margin: 20px;
+    font-weight: bold;
+    color: rgb(78, 77, 77);
+    
+}
+
+/*------------------------------------------------*/
+/*CONTATO*/
+
+.contato{
+    background-color: rgb(232, 232, 232);
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px
+    
+}
+.box-contact{
+    background-color: rgb(255, 255, 255);
+    width: 70%;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    text-align: center;
+}
+.contact-list{
+    display: flex;
+    margin: 40px;
+    
+}
+.contact-list li{
+    padding: 0 20px;
+    list-style: none;
+    font-weight: bold;
+    color: rgb(105, 105, 105);
+   
+}
+
+/*------------------------------------------------*/
+/*RODAPÉ*/
+
+.rodape{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px;
+}
+.rodape h3{
+    color: rgb(9, 108, 201);
+}
